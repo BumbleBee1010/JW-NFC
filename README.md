@@ -17,3 +17,13 @@ I decided to make the PCB 52mm by 34mm so it is nice and small. You can see I fl
 <img width="899" height="587" alt="Screenshot 2026-12-17 213644" src="https://github.com/user-attachments/assets/d41b7af7-8bef-4b08-a59b-b300e786bfad" />
 *PCB layout
 
+## BOM
+| Item | Qty | Supplier | Cost/item | Total Cost |
+| :--- | :---: | :--- | :---: | :---: |
+| [Custom PCB and Assembly](https://jlc3dp.com) | 1 | JLC3DP | $18.78 | $18.78 |
+| Shipping and tax | 1 | — | — | $6.60 | 
+| Total | 1 | — | — | $25.38 | 
+
+## Software
+You can find out about flashing the board in link below.
+https://github.com/Hugoyhu/NTAG-I2C-Eval-Board

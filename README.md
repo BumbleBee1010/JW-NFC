@@ -2,7 +2,7 @@
 A  custom minimal NFC card in a small footprint.
 
 ## PCB Schematic
-I found the parts in the EasyEDA library by searching up the component names. I then joined all the components together using wires. 
+I found the parts in the EasyEDA library by searching up the component names. I then joined all the components together using wires. Files are EasyEDA, but had to name them like Kicad to be recognised for some reason.
 <img width="839" height="348" alt="Screenshot 2026-12-17 213648" src="https://github.com/user-attachments/assets/a6161f57-1469-4a9c-90cf-599125dedae1" />
 
 ## PCB layout
@@ -18,7 +18,7 @@ I decided to make the PCB 52mm by 34mm so it is nice and small. You can see I fl
 *PCB layout
 
 ## BOM
-Can be ordered on JLCPCB
+Can be ordered on JLCPCB. Prices may vary.
 | Item | Qty | Supplier | Cost/item | Total Cost |
 | :--- | :---: | :--- | :---: | :---: |
 | [Custom PCB and Assembly](https://jlc3dp.com) | 1 | JLC3DP | $18.78 | $18.78 |

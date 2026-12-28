@@ -1,5 +1,5 @@
 # JW-NFC
-A  custom minimal NFC card in a small footprint.
+A  custom minimal NFC card in a small footprint. Only 52mm * 34mm * 1mm board.
 
 ## PCB Schematic
 I found the parts in the EasyEDA library by searching up the component names. I then joined all the components together using wires. Files are EasyEDA, but had to name them like Kicad to be recognised for some reason.
@@ -8,25 +8,25 @@ I found the parts in the EasyEDA library by searching up the component names. I 
 ## PCB layout
 I decided to make the PCB 52mm by 34mm so it is nice and small. You can see I flipped the coil to the other side compared to the other components so that it looked clean and you could see the coil. I added some 3.2mm holes in the corner if you wanted to attach it to something. 
 
-<img width="1238" height="777" alt="Screenshot 2026-12-17 213636" src="https://github.com/user-attachments/assets/d24eb6ee-afb3-4e9b-87fc-e7954cc33299" />
+<img width="1190" height="732" alt="image" src="https://github.com/user-attachments/assets/d9279212-1b66-4a45-a1df-7072b4dc1117" />
 *front
 
-<img width="1146" height="757" alt="Screenshot 2026-12-17 213641" src="https://github.com/user-attachments/assets/a6be8b00-cb24-47b6-883e-0dbcc2b457e3" />
+<img width="1211" height="759" alt="image" src="https://github.com/user-attachments/assets/cbd9588c-c993-49b4-b090-244437e64b6f" />
 *back
 
-<img width="899" height="587" alt="Screenshot 2026-12-17 213644" src="https://github.com/user-attachments/assets/d41b7af7-8bef-4b08-a59b-b300e786bfad" />
+<img width="847" height="534" alt="image" src="https://github.com/user-attachments/assets/92c1a358-df4b-45e2-b5f4-bec3a4a6f46c" />
 *PCB layout
 
 ## BOM
 Can be ordered on JLCPCB. Prices may vary.
 | Item | Qty | Supplier | Cost/item | Total Cost |
 | :--- | :---: | :--- | :---: | :---: |
-| [Custom PCB and Assembly](https://jlc3dp.com) | 1 | JLC3DP | $18.78 | $18.78 |
-| Shipping and tax | 1 | — | — | $6.60 | 
-| Total | 1 | — | — | $25.38 | 
+| [Custom PCB and Assembly](https://jlc3dp.com) | 1 | JLC3DP | $20.76 | $20.76 |
+| Shipping and tax | 1 | — | — | $6.20 | 
+| Total | 1 | — | — | $26.96 | 
 
-<img width="1333" height="424" alt="image" src="https://github.com/user-attachments/assets/86b14926-6432-43ed-991d-c84a2d6a39dc" />
+<img width="1305" height="342" alt="image" src="https://github.com/user-attachments/assets/fbb0d09b-8acf-4ea3-9b2d-eaf83c0ecdd8" />
 
 ## Software
-You can find out about flashing the board in link below.
-https://github.com/Hugoyhu/NTAG-I2C-Eval-Board
+You can find out about flashing the board in link below. 
+[Git repo for it](https://github.com/Hugoyhu/NTAG-I2C-Eval-Board)
